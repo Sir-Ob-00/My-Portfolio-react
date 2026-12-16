@@ -1,0 +1,129 @@
+%PDF-1.4
+%PortfolioCV
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5033 >>
+stream
+BT /F2 25 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 795.0 Tm (OWUSU BOATENG) Tj ET
+BT /F2 10.4 Tf 0.100 0.140 0.200 rg 1 0 0 1 45.0 770.0 Tm (FULL-STACK SOFTWARE DEVELOPER) Tj ET
+BT /F2 8.2 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 755.0 Tm (AI & MACHINE LEARNING  |  GRAPHIC DESIGN  |  IT EDUCATION) Tj ET
+BT /F1 8.2 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 740.0 Tm (Ghana  |  owusuboat05@gmail.com  |  +233 24 089 7702) Tj ET
+BT /F1 8.0 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 728.0 Tm (github.com/Sir-Ob-00  |  linkedin.com/in/owusu-boateng  |  my-portfolio-react-ebon.vercel.app) Tj ET
+0.420 0.270 0.820 RG 1.2 w 45.0 719.0 m 550.0 719.0 l S
+BT /F2 9.6 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 699.0 Tm (PROFESSIONAL PROFILE) Tj ET
+0.840 0.870 0.910 RG 0.7 w 45.0 694.0 m 550.0 694.0 l S
+BT /F1 8.7 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 681.0 Tm (Full-stack software developer, graphic designer and IT educator based in Ghana. I build responsive web) Tj ET
+BT /F1 8.7 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 669.8 Tm (applications, backend services, database-driven platforms and intelligent software for practical needs in) Tj ET
+BT /F1 8.7 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 658.6 Tm (education, real estate and business. My project experience spans frontend and backend development, API) Tj ET
+BT /F1 8.7 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 647.4 Tm (integration, database management, machine learning and computer vision. My education background supports clear) Tj ET
+BT /F1 8.7 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 636.2 Tm (technical communication and a user-focused approach to software.) Tj ET
+BT /F2 9.6 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 619.0 Tm (TECHNICAL SKILLS) Tj ET
+0.840 0.870 0.910 RG 0.7 w 45.0 614.0 m 550.0 614.0 l S
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 601.0 Tm (Programming:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 99.5 601.0 Tm (JavaScript, TypeScript, Python, SQL) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 588.9 Tm (Frontend:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 86.4 588.9 Tm (HTML5, CSS3, React, Tailwind CSS, Vite, responsive design, REST API integration) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 576.8 Tm (Backend:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 82.0 576.8 Tm (Node.js, Express.js, FastAPI, RESTful APIs, authentication, JWT, role-based access control, Server-Sent Events,) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 566.7 Tm (email API integration) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 554.6 Tm (Database Management:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 134.4 554.6 Tm (PostgreSQL, MongoDB, MongoDB Atlas, Prisma ORM, database design and migrations, SQL, data modelling) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 542.5 Tm (AI & Machine Learning:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 143.2 542.5 Tm (Scikit-learn, PyTorch, OpenCV, computer vision, facial recognition, NLP, intent classification,) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 532.4 Tm (deep learning, retrieval-augmented generation, generative AI integration, model training and evaluation) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 520.3 Tm (Hosting & Deployment Tools:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 165.1 520.3 Tm (Vercel, Render, GitHub Pages, Cloudinary, Aiven) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 508.2 Tm (Development Tools:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 125.7 508.2 Tm (Git, GitHub, Visual Studio Code, npm, pnpm, Swagger/OpenAPI, browser developer tools, API testing,) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 498.1 Tm (debugging) Tj ET
+BT /F2 8.25 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 486.0 Tm (Design & Professional:) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 143.2 486.0 Tm (Graphic design, visual branding, UI design, typography and composition, analytical thinking,) Tj ET
+BT /F1 8.25 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 475.9 Tm (problem solving, technical communication, collaboration, teaching and documentation) Tj ET
+BT /F2 9.6 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 460.8 Tm (EDUCATION) Tj ET
+0.840 0.870 0.910 RG 0.7 w 45.0 455.8 m 550.0 455.8 l S
+BT /F1 8.6 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 442.8 Tm (Bachelor of Science in Information Technology Education | Currently pursuing | AAMUSTED, Ghana) Tj ET
+BT /F1 8.6 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 430.3 Tm (Diploma in Basic Education | 2015-2018 | Atebubu College of Education) Tj ET
+BT /F1 8.6 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 417.8 Tm (West African Senior School Certificate Examination | 2011-2014 | Chiraa Senior High School) Tj ET
+BT /F1 8.2 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 404.3 Tm (Teaching and ICT education: lesson planning and delivery, learner support, assessment, practical ICT demonstrations and) Tj ET
+BT /F1 8.2 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 394.1 Tm (mentoring.) Tj ET
+BT /F1 7.3 Tf 0.420 0.470 0.530 rg 1 0 0 1 45.0 28.0 Tm (OWUSU BOATENG  |  FULL-STACK SOFTWARE DEVELOPER) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5492 >>
+stream
+BT /F2 18 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 795.0 Tm (OWUSU BOATENG) Tj ET
+BT /F2 10.2 Tf 0.100 0.140 0.200 rg 1 0 0 1 45.0 772.0 Tm (SELECTED PROJECT EXPERIENCE) Tj ET
+0.420 0.270 0.820 RG 1.2 w 45.0 764.0 m 550.0 764.0 l S
+BT /F1 8.3 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 749.0 Tm (Independent and collaborative software projects. Implemented functionality is distinguished from active development,) Tj ET
+BT /F1 8.3 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 738.8 Tm (research and simulated components.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 723.6 Tm (PRINCE B REALTY CONSULT | Real estate website and content management) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 711.6 Tm (Developed public property and content-management workflows and integrated a separately deployed REST API with PostgreSQL) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 701.9 Tm (hosted on Aiven. Deployed the frontend on GitHub Pages and backend API on Render; integrated Gmail API email) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 692.2 Tm (communication and a related AI chatbot. Stack: JavaScript, Node.js, Express.js, PostgreSQL, Aiven, Render, GitHub Pages.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 678.5 Tm (RESULTA | Examination results checker platform | LIVE) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 666.5 Tm (Contributed to a digital voucher service for Ghanaian examinations, supporting web and USSD access and individual and) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 656.8 Tm (bulk voucher purchasing. Website: resultagh.com.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 643.1 Tm (URBANDROP.IO | UK recipe discovery website | LIVE) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 631.1 Tm (Developed a recipe and food discovery platform for a UK audience, connecting recipe content with ethnic grocery) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 621.4 Tm (information. Website: urbandrop.io.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 607.7 Tm (PRINBOT | AI-powered real estate chatbot) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 595.7 Tm (Built a hybrid conversational flow combining intent classification, property catalogue retrieval, predefined responses) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 586.0 Tm (and generative AI fallback. Stack: Python, FastAPI, Scikit-learn, Gemini API, REST APIs and JavaScript.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 572.3 Tm (DUOMARK | Biometric attendance system | IN DEVELOPMENT) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 560.3 Tm (Developed attendance workflows with webcam-based facial recognition demonstrated using OpenCV and SFace. Fingerprint) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 550.6 Tm (verification remains simulated pending physical hardware integration. Stack: React, TypeScript, Node.js, Express,) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 540.9 Tm (PostgreSQL, Prisma and Python.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 527.2 Tm (RETAIL POS | Retail point of sale and inventory | IN DEVELOPMENT) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 515.2 Tm (Frontend contributor to a retail operations application. Frontend stack: React, TypeScript, Tailwind CSS and Vite.) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 505.5 Tm (Planned capabilities are distinct from implemented work.) Tj ET
+BT /F2 8.9 Tf 0.090 0.130 0.190 rg 1 0 0 1 45.0 491.8 Tm (CHIRAA DISTRICT SDA CHURCH | Management system | IN DEVELOPMENT) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 479.8 Tm (Worked on public and administrative workflows, management features and REST API integration. Migrated and verified 12) Tj ET
+BT /F1 8.15 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 470.1 Tm (website images through Cloudinary. Stack includes React, Node.js, PostgreSQL, Aiven, Cloudinary and Vercel.) Tj ET
+BT /F2 9.6 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 453.4 Tm (EARLIER FRONTEND PROJECTS) Tj ET
+0.840 0.870 0.910 RG 0.7 w 45.0 448.4 m 550.0 448.4 l S
+BT /F1 8.2 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 435.4 Tm (Miami Walker landing page \(HTML, CSS\) | Photography Studio portfolio \(HTML, CSS, JavaScript; andy-b-studio.vercel.app\) |) Tj ET
+BT /F1 8.2 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 425.4 Tm (Abi's Kitchen restaurant website \(HTML, Tailwind CSS, JavaScript; abi-kitchen-app.vercel.app\).) Tj ET
+BT /F2 9.6 Tf 0.420 0.270 0.820 rg 1 0 0 1 45.0 410.4 Tm (RESEARCH & ADDITIONAL WORK) Tj ET
+0.840 0.870 0.910 RG 0.7 w 45.0 405.4 m 550.0 405.4 l S
+BT /F1 8.2 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 392.4 Tm (AI Campus Incident Detection: academic computer-vision experiments with video preprocessing and ResNet3D-18) Tj ET
+BT /F1 8.2 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 382.4 Tm (classification; further incident modules remain research scope.) Tj ET
+BT /F1 8.2 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 370.4 Tm (Secure Digital Student ID: student identity verification using server-signed, expiring QR codes.) Tj ET
+BT /F1 8.2 Tf 0.150 0.190 0.250 rg 1 0 0 1 45.0 358.4 Tm (Votely / VoteTick: digital voting and event-management concept; not presented as an operational product.) Tj ET
+BT /F1 8.0 Tf 0.340 0.390 0.450 rg 1 0 0 1 45.0 346.4 Tm (More project details: my-portfolio-react-ebon.vercel.app/projects) Tj ET
+BT /F1 7.3 Tf 0.420 0.470 0.530 rg 1 0 0 1 45.0 28.0 Tm (OWUSU BOATENG  |  FULL-STACK SOFTWARE DEVELOPER) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000022 00000 n 
+0000000071 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000469 00000 n 
+0000005553 00000 n 
+0000005689 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11232
+%%EOF
