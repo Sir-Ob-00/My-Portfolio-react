@@ -16,7 +16,7 @@ const Projects = () => {
           <div className="project-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all">
             <div className="h-48 overflow-hidden">
               <img 
-                src="IMAGES/Miami Walker.png" 
+                src="/images/projects/miami-walker/homepage.webp"
                 alt="Miami Walker" 
                 className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
               />
@@ -58,7 +58,7 @@ const Projects = () => {
           <div className="project-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all">
             <div className="h-48 overflow-hidden">
               <img 
-                src="IMAGES/Andy-B.png" 
+                src="/images/projects/photography-studio/homepage.webp"
                 alt="Photography Studio" 
                 className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
               />
@@ -100,7 +100,7 @@ const Projects = () => {
           <div className="project-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all">
             <div className="h-48 overflow-hidden">
               <img 
-                src="IMAGES/abi kitchen.png" 
+                src="/images/projects/restaurant-app/homepage.webp"
                 alt="Abi's Kitchen" 
                 className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
               />

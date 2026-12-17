@@ -3,6 +3,16 @@ import './App.css';
 import { profile } from './data/profile';
 import { projects } from './data/projects';
 
+const projectGroups = [
+  { id: 'production', title: 'Projects Live in Production', description: 'Public websites and services currently live.' },
+  { id: 'development', title: 'Other Development Projects', description: 'Projects deployed to Vercel while development continues.' },
+  { id: 'completed', title: 'Additional Completed Projects', description: 'Previously completed work and its preserved screenshots.' },
+];
+
+function getProjectsByGroup(groupId, items = projects) {
+  return items.filter((project) => project.portfolioGroup === groupId).sort((a, b) => a.groupOrder - b.groupOrder);
+}
+
 const icons = {
   menu: 'M4 6h16M4 12h16M4 18h16',
   close: 'M6 6l12 12M18 6L6 18',
@@ -114,7 +124,7 @@ function Hero() {
           </div>
         </div>
         <div className="hero-visual" aria-label="Portrait of Owusu Boateng">
-          <div className="portrait-frame"><img src="/IMAGES/PASS PIC AAMUTED.jpg" alt="Owusu Boateng" width="520" height="620" /></div>
+          <div className="portrait-frame"><img src="/images/profile/profile-photo.jpg" alt="Owusu Boateng" width="520" height="620" /></div>
         </div>
       </div>
     </section>
@@ -133,7 +143,7 @@ function About() {
     <section id="about" className="section">
       <SectionHeading eyebrow="About" title="Developer, educator and creative thinker." />
       <div className="about-grid">
-        <div className="about-photo"><img src="/IMAGES/IMG_2640.JPG" alt="Owusu Boateng at work" loading="lazy" width="720" height="900" /></div>
+        <div className="about-photo"><img src="/images/IMG_2640.JPG" alt="Owusu Boateng at work" loading="lazy" width="720" height="900" /></div>
         <div className="about-copy">
           <p>I am Owusu Boateng, a full-stack software developer, graphic designer and IT educator based in Ghana, currently pursuing a Bachelor of Science in Information Technology Education.</p>
           <p>My journey began with a passion for graphic design and frontend development. Over time, I expanded into backend development, database management, API integration and artificial intelligence, developing practical software solutions for different industries.</p>
@@ -175,30 +185,89 @@ function Skills() {
 function ProjectCard({ project }) {
   return (
     <article className="project-card">
-      <Link to={`/projects/${project.slug}`} className="project-visual" aria-label={`View ${project.title} case study`}>
-        {project.thumbnail ? <img src={project.thumbnail} alt={`${project.title} project preview`} loading="lazy" width="800" height="500" /> : <div className="project-cover"><span>{project.title.slice(0, 2).toUpperCase()}</span><p>{project.subtitle}</p></div>}
-        <span className={`status status-${project.status.toLowerCase().replaceAll(' ', '-')}`}>{project.status}</span>
-      </Link>
+      {project.thumbnail && <Link to={`/projects/${project.slug}`} className="project-visual" aria-label={`View ${project.title} case study`}>
+        <img src={project.thumbnail} alt={project.screenshots[0]?.alt || `${project.title} project screenshot`} loading="lazy" decoding="async" width="800" height="500" />
+      </Link>}
       <div className="project-body">
-        <p className="project-category">{project.categories[0]}</p>
+        <div className="project-meta-row"><p className="project-category">{project.categories[0]}</p><span className={`status status-${project.status.toLowerCase().replaceAll(' ', '-')}`}>{project.status}</span></div>
         <h3>{project.title}</h3>
         <p>{project.shortDescription}</p>
         <div className="tag-row">{project.technologies.slice(0, 4).map((item) => <span key={item}>{item}</span>)}</div>
         <div className="project-actions">
           <Link to={`/projects/${project.slug}`} className="text-link">View Case Study <Icon name="arrow" /></Link>
-          {project.liveUrl && <a className="icon-link" href={project.liveUrl} target="_blank" rel="noreferrer" aria-label={`Visit ${project.title}`}><Icon name="external" /></a>}
-          {project.githubUrl && <a className="icon-link" href={project.githubUrl} target="_blank" rel="noreferrer" aria-label={`${project.title} GitHub`}><Icon name="github" /></a>}
+          {project.liveUrl && <a className="text-link project-external-link" href={project.liveUrl} target="_blank" rel="noreferrer"><Icon name="external" />Live Website</a>}
+          {project.githubUrl && <a className="text-link project-external-link" href={project.githubUrl} target="_blank" rel="noreferrer"><Icon name="github" />GitHub</a>}
         </div>
       </div>
     </article>
   );
 }
 
+function ScreenshotGallery({ project }) {
+  const [selectedIndex, setSelectedIndex] = useState(null);
+  const [touchStartX, setTouchStartX] = useState(null);
+  const screenshots = project.screenshots;
+
+  useEffect(() => {
+    if (selectedIndex === null) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') setSelectedIndex(null);
+      if (event.key === 'ArrowLeft') setSelectedIndex((index) => (index - 1 + screenshots.length) % screenshots.length);
+      if (event.key === 'ArrowRight') setSelectedIndex((index) => (index + 1) % screenshots.length);
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [selectedIndex, screenshots.length]);
+
+  if (!screenshots.length) return null;
+  const selectedScreenshot = selectedIndex === null ? null : screenshots[selectedIndex];
+  const navigateBySwipe = (event) => {
+    if (touchStartX === null || screenshots.length < 2) return;
+    const distance = event.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(distance) > 50) {
+      setSelectedIndex((index) => (index + (distance < 0 ? 1 : -1) + screenshots.length) % screenshots.length);
+    }
+    setTouchStartX(null);
+  };
+
+  return (
+    <div className="case-gallery" aria-label={`${project.title} screenshots`}>
+      {screenshots.map((screenshot, index) => (
+        <button className="screenshot-tile" key={screenshot.src} onClick={() => setSelectedIndex(index)} aria-label={`Enlarge screenshot: ${screenshot.caption}`}>
+          <img src={screenshot.src} alt={screenshot.alt} loading="lazy" decoding="async" />
+          <span>{screenshot.caption}</span>
+        </button>
+      ))}
+      {selectedScreenshot && <div className="lightbox" role="dialog" aria-modal="true" aria-label={`${project.title} screenshot preview`} onClick={(event) => { if (event.target === event.currentTarget) setSelectedIndex(null); }}>
+        <button className="lightbox-close" onClick={() => setSelectedIndex(null)} aria-label="Close screenshot preview">×</button>
+        {screenshots.length > 1 && <button className="lightbox-nav lightbox-prev" onClick={() => setSelectedIndex((index) => (index - 1 + screenshots.length) % screenshots.length)} aria-label="Previous screenshot">‹</button>}
+        <figure className="lightbox-figure" onTouchStart={(event) => setTouchStartX(event.touches[0].clientX)} onTouchEnd={navigateBySwipe}>
+          <img src={selectedScreenshot.src} alt={selectedScreenshot.alt} />
+          <figcaption>{selectedScreenshot.caption}</figcaption>
+        </figure>
+        {screenshots.length > 1 && <button className="lightbox-nav lightbox-next" onClick={() => setSelectedIndex((index) => (index + 1) % screenshots.length)} aria-label="Next screenshot">›</button>}
+      </div>}
+    </div>
+  );
+}
+
 function FeaturedProjects() {
+  const featuredGroups = projectGroups
+    .filter((group) => group.id !== 'completed')
+    .map((group) => ({ ...group, projects: getProjectsByGroup(group.id, projects.filter((project) => project.featured)) }))
+    .filter((group) => group.projects.length > 0);
   return (
     <section id="projects" className="section">
-      <SectionHeading eyebrow="Selected Work" title="Featured projects." text="A selection of full-stack, AI, educational and business systems." />
-      <div className="featured-grid">{projects.filter((project) => project.featured).map((project) => <ProjectCard key={project.id} project={project} />)}</div>
+      <SectionHeading eyebrow="Selected Work" title="Live products and development work." text="Explore production websites, active Vercel projects and selected completed work." />
+      <div className="project-groups">{featuredGroups.map((group) => <section className="project-group" key={group.id}>
+        <div className="project-group-heading"><h3>{group.title}</h3><p>{group.description}</p></div>
+        <div className="featured-grid">{group.projects.map((project) => <ProjectCard key={project.id} project={project} />)}</div>
+      </section>)}</div>
       <div className="section-cta"><Link to="/projects" className="button button-secondary">Explore All Projects <Icon name="arrow" /></Link></div>
     </section>
   );
@@ -238,7 +307,7 @@ function Services() {
     ['Website Design and Development', 'Developing modern, responsive and accessible websites for individuals, businesses and organisations.', 'projects'],
     ['Full-Stack Web Development', 'Building integrated applications with interactive interfaces, backend services and database functionality.', 'projects'],
     ['Backend and API Development', 'Developing RESTful APIs, authentication systems, database integrations and application business logic.', 'projects'],
-    ['Business Management Systems', 'Developing software for inventory, sales, attendance, membership management and business operations.', 'projects/retail-pos'],
+    ['Business Management Systems', 'Developing software for inventory, sales, membership management and business operations.', 'projects/skillbridge'],
     ['AI and Chatbot Integration', 'Integrating intelligent chatbots, machine learning models and AI-powered features into applications.', 'projects/prinbot'],
     ['Graphic Design and Branding', 'Creating logos, promotional materials, brand identities and professional digital graphics.', 'projects'],
   ];
@@ -264,11 +333,14 @@ function ProjectsPage() {
     (status === 'All' || project.status === status) &&
     (`${project.title} ${project.shortDescription} ${project.technologies.join(' ')}`).toLowerCase().includes(search.toLowerCase())
   );
+  const visibleGroups = projectGroups
+    .map((group) => ({ ...group, projects: getProjectsByGroup(group.id, filtered) }))
+    .filter((group) => group.projects.length > 0);
   const clear = () => { setSearch(''); setCategory('All'); setTechnology('All'); setStatus('All'); };
   useEffect(() => { document.title = 'Projects | Owusu Boateng'; }, []);
   return (
     <main className="page-main">
-      <section className="page-hero"><p className="eyebrow">Project Archive</p><h1>Work across software, AI and the web.</h1><p>Explore implemented systems, active development and clearly labelled research work.</p></section>
+      <section className="page-hero"><p className="eyebrow">Project Archive</p><h1>Work across software, AI and the web.</h1><p>Browse live production sites, Vercel development projects and selected completed work.</p></section>
       <section className="section project-directory">
         <div className="project-tools">
           <label className="search-field"><Icon name="search" /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search projects" aria-label="Search projects" /></label>
@@ -277,7 +349,10 @@ function ProjectsPage() {
           <label><span>Status</span><select value={status} onChange={(event) => setStatus(event.target.value)}>{statuses.map((item) => <option key={item}>{item}</option>)}</select></label>
           <button className="clear-button" onClick={clear}>Clear filters</button>
         </div>
-        {filtered.length ? <div className="featured-grid">{filtered.map((project) => <ProjectCard key={project.id} project={project} />)}</div> : <div className="empty-state"><h3>No matching projects</h3><p>Try clearing a filter or using a broader search.</p><button className="button" onClick={clear}>Clear filters</button></div>}
+        {visibleGroups.length ? <div className="project-groups">{visibleGroups.map((group) => <section className="project-group" key={group.id}>
+          <div className="project-group-heading"><h2>{group.title}</h2><p>{group.description}</p></div>
+          <div className="featured-grid">{group.projects.map((project) => <ProjectCard key={project.id} project={project} />)}</div>
+        </section>)}</div> : <div className="empty-state"><h3>No matching projects</h3><p>Try clearing a filter or using a broader search.</p><button className="button" onClick={clear}>Clear filters</button></div>}
       </section>
     </main>
   );
@@ -313,7 +388,7 @@ function ProjectDetails() {
           <div><span>Status</span><b>{project.status}</b></div><div><span>Role</span><b>{project.role}</b></div><div><span>Year</span><b>{project.year}</b></div>
         </aside>
         <div className="case-main">
-          {project.thumbnail && <img className="case-image" src={project.thumbnail} alt={`${project.title} project preview`} width="1200" height="750" />}
+          <ScreenshotGallery project={project} />
           <section><p className="eyebrow">Overview</p><h2>What this project addresses</h2><p>{project.shortDescription}</p></section>
           {project.features.length > 0 && <section><p className="eyebrow">Implemented scope</p><h2>Core features</h2><div className="check-grid">{project.features.map((feature) => <span key={feature}><Icon name="check" />{feature}</span>)}</div></section>}
           {project.plannedFeatures.length > 0 && <section><p className="eyebrow">Development scope</p><h2>Planned or ongoing</h2><div className="check-grid planned">{project.plannedFeatures.map((feature) => <span key={feature}>{feature}</span>)}</div></section>}

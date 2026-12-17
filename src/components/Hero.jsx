@@ -53,7 +53,7 @@ const Hero = () => {
         <div className="md:w-1/2 flex justify-center">
           <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl">
             <img 
-              src="IMAGES/PASS PIC AAMUTED.jpg" 
+              src="/images/profile/profile-photo.jpg"
               alt="Owusu Picture" 
               className="w-full h-full object-cover"
             />

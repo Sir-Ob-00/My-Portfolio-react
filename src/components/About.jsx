@@ -15,7 +15,7 @@ const About = () => {
           <div className="md:w-1/3 flex justify-center">
             <div className="relative rounded-2xl overflow-hidden shadow-xl">
               <img 
-                src="IMAGES/IMG_2640.JPG" 
+                src="/images/IMG_2640.JPG"
                 alt="OB's Picture" 
                 className="w-full h-full object-cover"
               />
